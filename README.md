@@ -131,7 +131,7 @@ Lab only. Your subscription, your tenant, no organisation data. Never commit API
 
 ## About me
 
-Mosa Mofokeng is a junior Cyber Security Analyst in Cape Town, South Africa. She holds ISC2 CC and Microsoft SC-200. This is one of her portfolio projects. She does the lab work and adds the evidence herself.
+Mosa Mofokeng is a junior Cyber Security Analyst in Cape Town, South Africa. He holds ISC2 CC and Microsoft SC-200. This is one of his portfolio projects. He does the lab work and adds the evidence himself.
 
 - GitHub: [https://github.com/Sasa021](https://github.com/Sasa021)
 - LinkedIn: [Mosa: paste your LinkedIn profile URL here](https://www.linkedin.com/)
